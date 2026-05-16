@@ -1,0 +1,19 @@
+CREATE DATABASE Mydata;
+
+USE Mydata;
+
+CREATE TABLE hospital(
+    Nameoftablets VARCHAR(255),
+    ref VARCHAR(255),
+    Dose VARCHAR(255),
+    NumberofTablets VARCHAR(255),
+    Lot VARCHAR(255),
+    Issuedate VARCHAR(255),
+    Expdate VARCHAR(255),
+    DailyDose VARCHAR(255),
+    StorageAdvice VARCHAR(255),
+    NHSNumber VARCHAR(255),
+    PatientName VARCHAR(255),
+    DateOfBirth VARCHAR(255),
+    PatientAddress VARCHAR(255)
+);
